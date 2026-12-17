@@ -37,3 +37,5 @@ Course project: Database Management System (CSE 223).
 
 ## Note
 GPS uses sample data, and the schedule assistant is rule-based (no LLM).
+## Interface Preview
+Full UI screens and interface walkthrough (34 screens): View Canva Presentation-> https://canva.link/zxx3sla0bdxf84d
